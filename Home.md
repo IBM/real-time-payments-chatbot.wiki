@@ -15,7 +15,7 @@ Chabots are radically transforming user experience for many of the services we n
 
 
 # Author
-* [Denzil Menezes]
+* [Denzil Menezes](http://linkedin.com/in/denzil-menezes-a4277729)
 * [Raheel Zubairy](https://www.linkedin.com/in/raheel-zubairy-36614416/)
 
 
