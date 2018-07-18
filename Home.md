@@ -23,7 +23,7 @@ Chabots are radically transforming user experience for many of the services we n
 * https://github.com/IBM/real-time-payments-chatbot
 
 # Video
-* https://youtu.be/nLHBmPQa_FY
+* https://youtu.be/lZTB39gKhVk
 
 # Try the App
 * http://real-time-payments-chatbot.mybluemix.net/
